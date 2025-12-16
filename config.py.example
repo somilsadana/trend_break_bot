@@ -1,0 +1,28 @@
+"""
+Configuration file for HyperLiquid Scanner Bot
+"""
+
+# Discord Configuration
+DISCORD_TOKEN = "YOUR_DISCORD_BOT_TOKEN"  # Replace with your Discord bot token
+DISCORD_CHANNEL_ID = 0  # Replace with your Discord channel ID
+
+# Scanner Configuration
+SCAN_INTERVAL_MINUTES = 60  # How often to run the scanner (in minutes)
+PRICE_CHANGE_THRESHOLD = 10.0  # Minimum price change percentage (e.g., 10 = 10%)
+MIN_MARKET_CAP_USD = 50_000_000  # Minimum market cap in USD ($50M)
+MAX_MARKET_CAP_USD = 250_000_000  # Maximum market cap in USD ($250M)
+TIMEFRAME_HOURS = 24  # Time window to calculate price change (24 hours)
+
+# HyperLiquid API Configuration
+HYPERLIQUID_API_URL = "https://api.hyperliquid.xyz/info"
+
+# Notification Settings
+ENABLE_DISCORD = True  # Set to False to disable Discord notifications
+ENABLE_CONSOLE = True  # Set to False to disable console output
+SAVE_TO_FILE = True  # Save results to a file
+OUTPUT_FILE = "scan_results.txt"
+
+# Advanced Settings
+MAX_COINS_PER_SCAN = 100  # Maximum number of coins to scan per run
+RETRY_ATTEMPTS = 3  # Number of retry attempts for API calls
+RETRY_DELAY_SECONDS = 5  # Delay between retries
